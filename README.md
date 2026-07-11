@@ -2,7 +2,7 @@
 
 C++ ile sıcaklık ve voltaj sensörü verilerini simüle eden, ardından bu verileri işleyip MATLAB/Octave üzerinde görselleştiren bir mini proje.
 
-## 🛠 Kullanılan Teknolojiler
+##  Kullanılan Teknolojiler
 * **Dil:** C++
 * **Görselleştirme:** MATLAB / GNU Octave
 * **Süreç Yönetimi:** Makefile
